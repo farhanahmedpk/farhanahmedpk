@@ -1,0 +1,111 @@
+{
+  "username": "farhanahmedpk",
+  "headerName": "FARHAN",
+  "role": "Full stack vibecoder & community builder crafting high-utility web apps",
+  "location": "Islamabad, Pakistan",
+  "avatarPath": "profile/assets/avatar.jpg",
+  "palette": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  },
+  "about": [
+    {
+      "message": "feat: building animated SVG engines & developer community portals",
+      "date": "Today"
+    },
+    {
+      "message": "chore: refining role-based Firestore rules & zero-cost cloud workflows",
+      "date": "This week"
+    },
+    {
+      "message": "ship: launched campus event pass, check-in & certificate hub",
+      "date": "Last month"
+    },
+    {
+      "message": "init: started shipping full-stack web apps in Islamabad",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "React", "slug": "react" },
+    { "name": "Next.js", "slug": "nextdotjs" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Vite", "slug": "vite" },
+    { "name": "Tailwind", "slug": "tailwindcss" },
+    { "name": "Firebase", "slug": "firebase" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "Python", "slug": "python" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Figma", "slug": "figma" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" },
+    { "name": "Linux", "slug": "linux" },
+    { "name": "Vercel", "slug": "vercel" }
+  ],
+  "projects": [
+    {
+      "name": "gdgoc-szabist-portal",
+      "url": "https://github.com/farhanahmedpk/gdgoc-szabist-portal",
+      "description": "High-utility developer community hub with QR passes, certificates & live alerts.",
+      "language": "TypeScript",
+      "tags": ["react", "firebase", "community"]
+    },
+    {
+      "name": "farhanahmedpk",
+      "url": "https://github.com/farhanahmedpk/farhanahmedpk",
+      "description": "Zero-dependency pixel-grid SVG renderer for animated GitHub profile cards.",
+      "language": "JavaScript",
+      "tags": ["svg", "css-keyframes", "nodejs"]
+    },
+    {
+      "name": "campus-gate-pass",
+      "url": "https://github.com/farhanahmedpk/campus-gate-pass",
+      "description": "Real-time event check-in scanner and automated attendee verification workflow.",
+      "language": "TypeScript",
+      "tags": ["pwa", "security", "realtime"]
+    },
+    {
+      "name": "gemini-dev-toolkit",
+      "url": "https://github.com/farhanahmedpk/gemini-dev-toolkit",
+      "description": "Structured prompt workflows and rapid prototyping templates for student builders.",
+      "language": "Python",
+      "tags": ["ai", "gemini", "automation"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "slug": "instagram",
+      "url": "https://instagram.com/farhanahmedpk"
+    },
+    {
+      "label": "GitHub",
+      "slug": "github",
+      "url": "https://github.com/farhanahmedpk"
+    },
+    {
+      "label": "LinkedIn",
+      "slug": "linkedin",
+      "url": "https://linkedin.com/in/therealfarhanahmed"
+    },
+    {
+      "label": "Email",
+      "slug": "gmail",
+      "url": "mailto:farhanahmed10007@gmail.com"
+    }
+  ]
+}
