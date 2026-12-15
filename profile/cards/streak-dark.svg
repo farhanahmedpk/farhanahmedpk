@@ -34,7 +34,7 @@
     <line x1="896" y1="54" x2="896" y2="224" stroke="#2E1A1C" stroke-width="1.5"/>
     <g transform="translate(918, 78)">
       <text x="0" y="0" font-size="12" font-weight="700" fill="#A98F8B">TOTAL CONTRIBUTIONS</text>
-      <text x="0" y="24" font-size="22" font-weight="700" fill="#FBF3EC">54</text>
+      <text x="0" y="24" font-size="22" font-weight="700" fill="#FBF3EC">56</text>
 
       <text x="0" y="58" font-size="12" font-weight="700" fill="#A98F8B">CURRENT STREAK</text>
       <text x="0" y="80" font-size="18" font-weight="700" fill="#E1141A">1 days</text>

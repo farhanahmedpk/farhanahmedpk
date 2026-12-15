@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" />
-  <img alt="FARHAN — Full stack vibecoder &amp; community builder crafting high-utility web apps" src="profile/cards/header-light.svg" width="100%" />
+  <img alt="FARHAN — Vibe Coder and Cybersecurity Enthusiast" src="profile/cards/header-light.svg" width="100%" />
 </picture>
 
 <picture>
@@ -46,7 +46,7 @@
     <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
-  <img alt="gdgoc-szabist-portal: High-utility developer community hub with QR passes, certificates &amp; live alerts." src="profile/cards/project-1-light.svg" width="49%" />
+  <img alt="gdgoc-szabist-portal: Developer community hub with QR passes, certificates &amp; live alerts." src="profile/cards/project-1-light.svg" width="49%" />
 </picture>
   </a>
   <a href="https://github.com/farhanahmedpk/farhanahmedpk">
@@ -59,24 +59,24 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/farhanahmedpk/campus-gate-pass">
+  <a href="https://github.com/farhanahmedpk/net-packet-guard">
     <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
-  <img alt="campus-gate-pass: Real-time event check-in scanner and automated attendee verification workflow." src="profile/cards/project-3-light.svg" width="49%" />
+  <img alt="net-packet-guard: Python automation scripts for packet inspection &amp; log anomaly triage." src="profile/cards/project-3-light.svg" width="49%" />
 </picture>
   </a>
-  <a href="https://github.com/farhanahmedpk/gemini-dev-toolkit">
+  <a href="https://github.com/farhanahmedpk/ai-studio-workflows">
     <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg" />
-  <img alt="gemini-dev-toolkit: Structured prompt workflows and rapid prototyping templates for student builders." src="profile/cards/project-4-light.svg" width="49%" />
+  <img alt="ai-studio-workflows: Agentic AI workflows and rapid prototyping templates built with AI Studio." src="profile/cards/project-4-light.svg" width="49%" />
 </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://instagram.com/farhanahmedpk">
+  <a href="https://instagram.com/i_am_farhanahmed_">
     <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg" />
@@ -90,7 +90,7 @@
   <img alt="GitHub profile link" src="profile/cards/link-2-light.svg" width="23%" />
 </picture>
   </a>
-  <a href="https://linkedin.com/in/therealfarhanahmed">
+  <a href="https://www.linkedin.com/in/therealfarhanahmed/">
     <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg" />
