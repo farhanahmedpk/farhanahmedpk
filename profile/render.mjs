@@ -26,8 +26,8 @@ try {
 let fontRegularBuf = null;
 let fontBoldBuf = null;
 try {
-  fontRegularBuf = await fs.readFile(path.join(__dirname, 'assets', 'JetBrainsMono-Regular.ttf'));
-  fontBoldBuf = await fs.readFile(path.join(__dirname, 'assets', 'JetBrainsMono-Bold.ttf'));
+  fontRegularBuf = await fs.readFile(path.join(__dirname, 'assets', 'JetBrainsMono-VariableFont_wght.ttf'));
+  fontBoldBuf = fontRegularBuf;
 } catch {
   console.warn('JetBrainsMono TTFs not found in profile/assets/ — falling back to system monospace metrics.');
 }
