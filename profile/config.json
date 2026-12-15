@@ -1,7 +1,7 @@
 {
   "username": "farhanahmedpk",
   "headerName": "FARHAN",
-  "role": "Full stack vibecoder & community builder crafting high-utility web apps",
+  "role": "Vibe Coder and Cybersecurity Enthusiast",
   "location": "Islamabad, Pakistan",
   "avatarPath": "profile/assets/avatar.jpg",
   "palette": {
@@ -22,45 +22,45 @@
   },
   "about": [
     {
-      "message": "feat: building animated SVG engines & developer community portals",
+      "message": "feat: building agentic AI workflows & animated SVG systems",
       "date": "Today"
     },
     {
-      "message": "chore: refining role-based Firestore rules & zero-cost cloud workflows",
+      "message": "sec: automating network analysis & SIEM workflows with Python",
       "date": "This week"
     },
     {
-      "message": "ship: launched campus event pass, check-in & certificate hub",
-      "date": "Last month"
+      "message": "cert: earned Google Cybersecurity Professional Certificate",
+      "date": "Jun 2026"
     },
     {
-      "message": "init: started shipping full-stack web apps in Islamabad",
-      "date": "2024"
+      "message": "init: started building in C++, Python, SQL & Linux",
+      "date": "2025"
     }
   ],
   "stack": [
-    { "name": "TypeScript", "slug": "typescript" },
-    { "name": "React", "slug": "react" },
-    { "name": "Next.js", "slug": "nextdotjs" },
-    { "name": "Node.js", "slug": "nodedotjs" },
-    { "name": "Vite", "slug": "vite" },
-    { "name": "Tailwind", "slug": "tailwindcss" },
-    { "name": "Firebase", "slug": "firebase" },
-    { "name": "JavaScript", "slug": "javascript" },
     { "name": "Python", "slug": "python" },
+    { "name": "C++", "slug": "cplusplus" },
+    { "name": "Linux", "slug": "linux" },
     { "name": "PostgreSQL", "slug": "postgresql" },
-    { "name": "Docker", "slug": "docker" },
-    { "name": "Figma", "slug": "figma" },
+    { "name": "MySQL", "slug": "mysql" },
+    { "name": "SQLite", "slug": "sqlite" },
+    { "name": "Wireshark", "slug": "wireshark" },
+    { "name": "Splunk", "slug": "splunk" },
+    { "name": "VirtualBox", "slug": "virtualbox" },
+    { "name": "Google Gemini", "slug": "googlegemini" },
     { "name": "Git", "slug": "git" },
     { "name": "GitHub", "slug": "github" },
-    { "name": "Linux", "slug": "linux" },
-    { "name": "Vercel", "slug": "vercel" }
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "React", "slug": "react" },
+    { "name": "Firebase", "slug": "firebase" }
   ],
   "projects": [
     {
       "name": "gdgoc-szabist-portal",
       "url": "https://github.com/farhanahmedpk/gdgoc-szabist-portal",
-      "description": "High-utility developer community hub with QR passes, certificates & live alerts.",
+      "description": "Developer community hub with QR passes, certificates & live alerts.",
       "language": "TypeScript",
       "tags": ["react", "firebase", "community"]
     },
@@ -72,25 +72,25 @@
       "tags": ["svg", "css-keyframes", "nodejs"]
     },
     {
-      "name": "campus-gate-pass",
-      "url": "https://github.com/farhanahmedpk/campus-gate-pass",
-      "description": "Real-time event check-in scanner and automated attendee verification workflow.",
-      "language": "TypeScript",
-      "tags": ["pwa", "security", "realtime"]
+      "name": "net-packet-guard",
+      "url": "https://github.com/farhanahmedpk/net-packet-guard",
+      "description": "Python automation scripts for packet inspection & log anomaly triage.",
+      "language": "Python",
+      "tags": ["cybersecurity", "linux", "automation"]
     },
     {
-      "name": "gemini-dev-toolkit",
-      "url": "https://github.com/farhanahmedpk/gemini-dev-toolkit",
-      "description": "Structured prompt workflows and rapid prototyping templates for student builders.",
+      "name": "ai-studio-workflows",
+      "url": "https://github.com/farhanahmedpk/ai-studio-workflows",
+      "description": "Agentic AI workflows and rapid prototyping templates built with AI Studio.",
       "language": "Python",
-      "tags": ["ai", "gemini", "automation"]
+      "tags": ["ai-studio", "agents", "prompts"]
     }
   ],
   "links": [
     {
       "label": "Instagram",
       "slug": "instagram",
-      "url": "https://instagram.com/farhanahmedpk"
+      "url": "https://instagram.com/i_am_farhanahmed_"
     },
     {
       "label": "GitHub",
@@ -100,7 +100,7 @@
     {
       "label": "LinkedIn",
       "slug": "linkedin",
-      "url": "https://linkedin.com/in/therealfarhanahmed"
+      "url": "https://www.linkedin.com/in/therealfarhanahmed/"
     },
     {
       "label": "Email",
