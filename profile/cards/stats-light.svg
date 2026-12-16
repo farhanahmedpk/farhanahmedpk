@@ -44,8 +44,8 @@
       <text class="drop-num" x="315" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#1E0B0C" style="animation-delay:0.58s">0</text>
       <text x="315" y="320" text-anchor="middle" font-size="12" font-weight="700" fill="#7A5E5A">ISSUES</text>
     
-      <rect class="drop-block" x="400" y="278" width="54" height="14" rx="3" fill="#F7C6BF" style="animation-delay:0.75s"/>
-      <text class="drop-num" x="427" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#1E0B0C" style="animation-delay:0.83s">0</text>
+      <rect class="drop-block" x="400" y="278" width="54" height="14" rx="3" fill="#F7C6BF" style="animation-delay:0.75s"/><rect class="drop-block" x="400" y="260" width="54" height="14" rx="3" fill="#F7C6BF" style="animation-delay:0.83s"/>
+      <text class="drop-num" x="427" y="250" text-anchor="middle" font-size="14" font-weight="700" fill="#1E0B0C" style="animation-delay:0.91s">1</text>
       <text x="427" y="320" text-anchor="middle" font-size="12" font-weight="700" fill="#7A5E5A">STARS</text>
     
       <rect class="drop-block" x="512" y="278" width="54" height="14" rx="3" fill="#F7C6BF" style="animation-delay:1.00s"/><rect class="drop-block" x="512" y="260" width="54" height="14" rx="3" fill="#F7C6BF" style="animation-delay:1.08s"/><rect class="drop-block" x="512" y="242" width="54" height="14" rx="3" fill="#F7C6BF" style="animation-delay:1.16s"/><rect class="drop-block" x="512" y="224" width="54" height="14" rx="3" fill="#F08A80" style="animation-delay:1.24s"/><rect class="drop-block" x="512" y="206" width="54" height="14" rx="3" fill="#F08A80" style="animation-delay:1.32s"/><rect class="drop-block" x="512" y="188" width="54" height="14" rx="3" fill="#F08A80" style="animation-delay:1.40s"/><rect class="drop-block" x="512" y="170" width="54" height="14" rx="3" fill="#E1141A" style="animation-delay:1.48s"/>
